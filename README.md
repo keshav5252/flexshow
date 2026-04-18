@@ -41,28 +41,35 @@
 
 <br/>
 
-<!-- 🖼️ HOME PAGE — Add screenshot here -->
+<!-- HOME PAGE -->
 **Home Page — Movies**
 ![Home Page](./public/homepage.png)
 
 <br/>
 
-<!-- 🖼️ TV SHOWS — Add screenshot here -->
+<!-- TV SHOWS -->
 **TV Shows Page**
 ![TV Shows](./public/tvshowspage.png)
 
 <br/>
 
-<!-- 🖼️ DETAIL PAGE — Add screenshot here -->
+<!-- DETAIL PAGE -->
 **Movie / Show Detail Page**
 ![Detail Page](./public/detailpage.png)
 
 <br/>
 
-<!-- 🖼️ DARK MODE — Add screenshot here -->
+<!-- DARK MODE-->
 **Light Mode**
 ![Light Mode](./public/lightmode.png)
 
+<!-- Login Page -->
+**Login Page**
+![Login page](./public/login.png)
+
+<!-- User Dashboard -->
+**User Dashboard**
+![User Dashboard](./public/dashboard.png)
 <br/>
 
 ---
