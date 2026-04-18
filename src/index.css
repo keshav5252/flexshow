@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme{
+  --color-blackout: #0a0a0a;
+  --color-blackout-2: #121111;
+  --color-whitesmoke: #f5f5f5;
+  --color-whiteon: #f0f0f0;
+  --font-poppins: 'Poppins', 'Roboto', 'Rubik', Arial, sans-serif;
+}
+
+* {
+  scrollbar-width: thin;
+  scroll-behavior: smooth;
+}
+
+body{
+  overflow-x: hidden
+} 
+
+@layer header {
+  .list {
+    @apply px-4 py-3 rounded-md cursor-pointer hover:text-blue-400 duration-100;
+  }
+
+  .flex-center {
+    @apply flex items-center justify-center;
+  }
+
+  .design-btn {
+    @apply cursor-pointer flex items-center gap-1 p-2 bg-blue-500 text-white font-medium rounded-md hover:bg-blue-600 duration-200;
+  }
+}
+
+@layer cards {
+  .tagger {
+    @apply px-2 py-1 bg-[#2e2d2d] rounded-lg text-white;
+  }
+
+  .spinner {
+    @apply relative w-10 h-10 m-auto border-4 border-red-500 rounded-full animate-spin before:absolute before:content-[''] before:w-5 before:h-5 before:bg-white dark:before:bg-blackout before:top-0 before:left-0 after:absolute after:content-[''] after:w-5 after:h-5 after:bottom-0 after:bg-white after:right-0 dark:after:bg-blackout;
+  }
+}
+
+@layer movieview {
+  .data-spans {
+    @apply my-5 flex gap-2 dark:text-white;
+  }
+}
